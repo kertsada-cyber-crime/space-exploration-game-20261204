@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astra Surveyor — Chart the Kestrel Reach</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #02040a; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: monospace; }
+  #wrap { text-align: center; }
+  canvas { display: block; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; background: #05070f; }
+  #help { color: #9aa3b2; font-size: 12px; margin-top: 8px; }
+  #help b { color: #e8b23a; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help"><b>ASTRA SURVEYOR</b> — WASD / arrows to fly &nbsp;•&nbsp; E scan &nbsp;•&nbsp; F refuel at Kestrel Station &nbsp;•&nbsp; R restart &nbsp;•&nbsp; Click to mark a target</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
